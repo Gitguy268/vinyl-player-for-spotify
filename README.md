@@ -2,11 +2,10 @@
 
 A web-based retro vinyl record player interface for your Spotify playback. 
 
-<!-- live-links -->
-**Live:** [gitguy268.github.io/vinyl-player-for-spotify](https://gitguy268.github.io/vinyl-player-for-spotify/) · [vinyl-player-for-spotify.vercel.app](https://vinyl-player-for-spotify.vercel.app)
-<!-- /live-links -->
+![The record player page with a Connect Spotify button and an empty tracklist](docs/screenshot.jpg)
 
-<!-- run-steps:start -->
+**Live:** [gitguy268.github.io/vinyl-player-for-spotify](https://gitguy268.github.io/vinyl-player-for-spotify/) · [vinyl-player-for-spotify.vercel.app](https://vinyl-player-for-spotify.vercel.app)
+
 ## Run it locally, step by step
 
 1. **Get the code:**
@@ -23,7 +22,6 @@ A web-based retro vinyl record player interface for your Spotify playback.
    ```
 
 3. **Open <http://localhost:8000/>** in your browser. Press `Ctrl+C` in the terminal to stop.
-<!-- run-steps:end -->
 
 ## Features
 * **Visual Vinyl Player**: Enjoy a classic vinyl aesthetic while listening to your favorite Spotify tracks.
